@@ -1,2 +1,2 @@
 # delta-demo
-my first repositoey
+my first git hub repositoery.
